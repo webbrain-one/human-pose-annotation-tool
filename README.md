@@ -1,3 +1,5 @@
+
+
 # Human pose annotation tool
 Annotation tool for 2D and 3D pose estimation. The tool is designed to work with custom datasets and supports both 2D and 3D annotations. The tool is built with the idea in mind of having a simple and easy-to-use interface for annotating images and videos for human pose estimation problems.
 
@@ -49,7 +51,7 @@ Windows:
 ```
 
 ## Main server run
-1. (Optional) Set your port in the script `backend/cfg.py` (default=51100).
+1. (Optional) Set your port in the `PORT` variable in `backend/cfg.py` (default=51100).
 2. Execute `python backend/server.py` to start the server. The server will be running on `http://localhost:51100`.
 
 ## Custom dataset support
